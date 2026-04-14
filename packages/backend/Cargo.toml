@@ -22,7 +22,7 @@ base64 = "0.22"
 uuid = { workspace = true }
 chrono = { workspace = true }
 aes-gcm = "0.10"
-rand = "0.8"
+rand = "0.9"
 dirs = "5.0"
 keyring = "2.3"
 anyhow = { workspace = true }

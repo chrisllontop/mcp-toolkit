@@ -15,7 +15,7 @@ reqwest = { workspace = true }
 dirs = "5.0"
 aes-gcm = "0.10"
 base64 = "0.22"
-rand = "0.8"
+rand = "0.9"
 keyring = "2.3"
 
 [[bin]]
